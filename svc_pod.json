@@ -1,0 +1,229 @@
+{
+ "mapping_version": "2026-12-18",
+ "source": "ZIM_Korea_Service_POD_Final_20261218.docx",
+ "note": "서비스별 도착항 참고용. 실제 기항·운임 적용은 개별 확인 필요. T/T 정보 없음.",
+ "excluded": {
+  "ZXB": "POD 확인 필요 (OJA T/S)",
+  "ZAT": "관리 대상 제외",
+  "CARIBBEAN": "운임 회람용 지역 그룹, 서비스 코드 아님",
+  "KCI": "문서에 도착항 정보 없음",
+  "ZAX(N)": "ZAX 통합 여부 승인 전"
+ },
+ "services": {
+  "ZCP": {
+   "area": "북중미 / 미동안",
+   "pods": [
+    "Manzanillo (MX)",
+    "Cartagena",
+    "Charleston",
+    "Savannah",
+    "Jacksonville",
+    "Kingston"
+   ],
+   "rotation": [
+    [
+     "Manzanillo (MX)",
+     16
+    ],
+    [
+     "Panama Canal",
+     null
+    ],
+    [
+     "Cartagena",
+     24
+    ],
+    [
+     "Charleston",
+     28
+    ],
+    [
+     "Savannah",
+     30
+    ],
+    [
+     "Jacksonville",
+     32
+    ],
+    [
+     "Kingston",
+     null
+    ]
+   ],
+   "tt": {
+    "Manzanillo (MX)": 16,
+    "Cartagena": 24,
+    "Charleston": 28,
+    "Savannah": 30,
+    "Jacksonville": 32
+   }
+  },
+  "ZNS": {
+   "area": "북미 동안",
+   "pods": [
+    "New York",
+    "Baltimore",
+    "Norfolk",
+    "Port Everglades"
+   ],
+   "rotation": [
+    [
+     "Panama Canal",
+     null
+    ],
+    [
+     "New York",
+     28
+    ],
+    [
+     "Baltimore",
+     32
+    ],
+    [
+     "Norfolk",
+     33
+    ],
+    [
+     "Port Everglades",
+     36
+    ]
+   ],
+   "tt": {
+    "New York": 28,
+    "Baltimore": 32,
+    "Norfolk": 33,
+    "Port Everglades": 36
+   }
+  },
+  "ZSL": {
+   "area": "북미 걸프",
+   "pods": [
+    "Mobile",
+    "Houston",
+    "Tampa",
+    "Miami",
+    "Freeport"
+   ],
+   "rotation": [
+    [
+     "Panama Canal",
+     null
+    ],
+    [
+     "Mobile",
+     24
+    ],
+    [
+     "Houston",
+     28
+    ],
+    [
+     "Tampa",
+     33
+    ],
+    [
+     "Miami",
+     36
+    ],
+    [
+     "Freeport",
+     38
+    ]
+   ],
+   "tt": {
+    "Mobile": 24,
+    "Houston": 28,
+    "Tampa": 33,
+    "Miami": 36,
+    "Freeport": 38
+   }
+  },
+  "ZNP": {
+   "area": "북미 서안 / 캐나다",
+   "pods": [
+    "Vancouver",
+    "Canada",
+    "US IPI"
+   ]
+  },
+  "ZX2": {
+   "area": "북미 서안",
+   "pods": [
+    "Los Angeles",
+    "US IPI"
+   ],
+   "via": "Ningbo T/S"
+  },
+  "ZMP": {
+   "area": "지중해 / 흑해",
+   "pods": [
+    "Haifa",
+    "Ashdod",
+    "Valencia",
+    "Barcelona",
+    "Genoa",
+    "Livorno",
+    "Venice",
+    "Ravenna",
+    "Salerno",
+    "Fos-sur-Mer",
+    "Koper",
+    "Piraeus",
+    "Mersin",
+    "Aliaga",
+    "Derince",
+    "Gemlik"
+   ],
+   "check": [
+    "Constanta (Booking Stop 확인 필요)"
+   ]
+  },
+  "ZAX": {
+   "area": "오세아니아",
+   "pods": [
+    "Brisbane",
+    "Sydney",
+    "Melbourne"
+   ]
+  },
+  "ZFS": {
+   "area": "남미 동안",
+   "pods": [
+    "Rio Grande",
+    "Imbituba",
+    "Itajai",
+    "Paranagua",
+    "Santos",
+    "Rio de Janeiro",
+    "Pecem",
+    "Suape",
+    "Salvador",
+    "Vitoria",
+    "Manaus",
+    "Buenos Aires",
+    "Montevideo",
+    "Asuncion"
+   ]
+  },
+  "AFRICA": {
+   "area": "아프리카",
+   "pods": [
+    "Apapa",
+    "Tincan",
+    "Onne",
+    "Port Lekki",
+    "Tema",
+    "Abidjan",
+    "Cotonou",
+    "Lome",
+    "Mombasa",
+    "Dar es Salaam",
+    "Cape Town",
+    "Durban"
+   ]
+  }
+ },
+ "notes": [
+  "ZCP/ZNS/ZSL rotation·T/T: ZIM Korea 영업 안내 메일(2026-12) 기준"
+ ]
+}

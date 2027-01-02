@@ -1,0 +1,48 @@
+{
+ "updated": "2026-12-19",
+ "note": "운항 이슈 목록. 선이 직접 고치는 파일. services에 서비스 코드를 넣으면 그 서비스 배에 경고가 붙음 (확인된 것만 넣기).",
+ "alerts": [
+  {
+   "id": "panama-draft-202612",
+   "level": "watch",
+   "region": "파나마 운하",
+   "title": "파나마 운하 네오파나막스 갑문 최대 흘수 50ft → 49ft (12/27부터)",
+   "detail": "11월이 관측 이래 가장 건조한 달이라 운하청이 흘수 제한을 다시 걸었어요. 통항 횟수 축소는 아직 발표되지 않았지만, 수위에 따라 추가 조정될 수 있어요. 큰 배는 실을 수 있는 양이 줄어 선적·일정에 영향이 있을 수 있어요.",
+   "effective": "2026-12-27",
+   "services": [
+    "ZCP",
+    "ZNS",
+    "ZSL"
+   ],
+   "email_note_ko": "파나마 운하 흘수 제한(12/27부터 49ft)으로 선적량·일정에 영향이 있을 수 있습니다.",
+   "email_note_en": "Due to the Panama Canal draft restriction (49 ft from Dec 27), loadings and schedules may be affected.",
+   "source": {
+    "name": "Panama Canal Authority 공지 (12/2 발표)",
+    "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
+   },
+   "services_note": "선 확인(12/19): 북미 동안·걸프 서비스는 파나마 경유. 서안(ZX2, ZNP)은 해당 없음"
+  }
+ ],
+ "links": [
+  {
+   "name": "Panama Canal 공지 (Advisories)",
+   "url": "https://pancanal.com/en/",
+   "desc": "흘수·통항 제한 공식 공지"
+  },
+  {
+   "name": "Kuehne+Nagel 주간 항만 운영 업데이트",
+   "url": "https://mykn.kuehne-nagel.com/news/",
+   "desc": "항만별 7일 평균 대기 시간"
+  },
+  {
+   "name": "Tradlinx 항만 혼잡 지수 (PCI)",
+   "url": "https://www.tradlinx.com/pci-report-20261214.html",
+   "desc": "전 세계 1,416개 항만 혼잡도, 2주 단위"
+  },
+  {
+   "name": "ZIM Customer Updates (Korea)",
+   "url": "https://www.zim.com/customer-updates?countryQuery=Korea",
+   "desc": "ZIM 공식 공지·할증료"
+  }
+ ]
+}
